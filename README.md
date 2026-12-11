@@ -50,19 +50,36 @@
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Hash Table
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0726-number-of-atoms](https://github.com/OH-Neuri/Algorithm-Solving/tree/master/0726-number-of-atoms) |
 ## String
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0592-fraction-addition-and-subtraction](https://github.com/OH-Neuri/Algorithm-Solving/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
 | [0726-number-of-atoms](https://github.com/OH-Neuri/Algorithm-Solving/tree/master/0726-number-of-atoms) |
 ## Stack
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0726-number-of-atoms](https://github.com/OH-Neuri/Algorithm-Solving/tree/master/0726-number-of-atoms) |
 ## Sorting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0726-number-of-atoms](https://github.com/OH-Neuri/Algorithm-Solving/tree/master/0726-number-of-atoms) |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0592-fraction-addition-and-subtraction](https://github.com/OH-Neuri/Algorithm-Solving/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0592-fraction-addition-and-subtraction](https://github.com/OH-Neuri/Algorithm-Solving/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0592-fraction-addition-and-subtraction](https://github.com/OH-Neuri/Algorithm-Solving/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0592-fraction-addition-and-subtraction](https://github.com/OH-Neuri/Algorithm-Solving/tree/main/0592-fraction-addition-and-subtraction/) | Medium |
 <!---LeetCode Topics End-->
