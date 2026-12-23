@@ -28,8 +28,6 @@ var carPooling = function(trips, capacity) {
             busIdx++
         }
 
-
-        console.log(current)
         if(current>capacity) return false
     }
 
