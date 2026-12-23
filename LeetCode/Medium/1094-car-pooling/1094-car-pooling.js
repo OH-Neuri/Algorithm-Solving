@@ -5,7 +5,6 @@
  */
 var carPooling = function(trips, capacity) {
     const sortedTrips = trips.sort((a,b)=>a[1]-b[1])
-    console.log(sortedTrips)
     const removeArr = Array(1000).fill(0) // 내리는 승객
     let current = 0 // 현재 승객 수 
     let busIdx = 0 // 현재 버스 위치
